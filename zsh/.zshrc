@@ -12,6 +12,8 @@ setopt HIST_IGNORE_ALL_DUPS
 setopt HIST_IGNORE_SPACE
 setopt HIST_REDUCE_BLANKS
 unsetopt beep
+# Some servers (e.g. CSIE workstations) set $MAIL to an unreadable spool file.
+unset MAILCHECK
 
 # ---------------------------------------------------------------- Environment
 export EDITOR=nvim
