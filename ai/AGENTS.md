@@ -60,4 +60,4 @@ Applies to new projects only. In existing repos, follow what's already there.
 
 ## Local
 
-Machine-specific rules live in `~/.config/AGENTS.local.md` (untracked, may not exist). If it exists and its content isn't already in context, read it first: @~/.config/AGENTS.local.md
+Machine-specific rules live in `~/.config/AGENTS.local.md` (untracked, may not exist). If it exists and its content isn't already in context, read it first: @~/.config/AGENTS.local.md @[AGENTS.local.md](~/.config/AGENTS.local.md)
