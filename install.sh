@@ -92,7 +92,9 @@ done
 # ----------------------------------------------------------------- Packages
 if (( use_sudo )) && [[ $distro == arch ]]; then
     log "pacman: ${PACMAN_PACKAGES[*]}"
-    "${SUDO[@]}" pacman -Syu --needed --noconfirm "${PACMAN_PACKAGES[@]}"
+    # Install only missing packages; no -y, since -Sy without -u is a partial upgrade.
+    # System upgrades stay a separate, explicit `pacman -Syu`.
+    "${SUDO[@]}" pacman -S --needed --noconfirm "${PACMAN_PACKAGES[@]}"
 else
     if (( use_sudo )); then
         log "apt: ${APT_PACKAGES[*]}"
