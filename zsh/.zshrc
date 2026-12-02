@@ -32,6 +32,9 @@ KEYTIMEOUT=1
 ZVM_INIT_MODE=sourcing
 ZVM_LINE_INIT_MODE=$ZVM_MODE_INSERT
 source "$ZSH_PLUGINS/zsh-vi-mode/zsh-vi-mode.plugin.zsh"
+# zvm's pre-redraw hook returns 1 outside insert mode, which stops
+# add-zle-hook-widget from running later hooks (zsh-syntax-highlighting).
+functions[zvm_zle-line-pre-redraw]+=$'\nreturn 0'
 
 # ---------------------------------------------------------------- Keybindings
 # Make ^W stop at path separators and ^[w delete a complete path component.
