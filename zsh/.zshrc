@@ -31,6 +31,9 @@ ZSH_PLUGINS="$HOME/.config/zsh/plugins"
 KEYTIMEOUT=1
 ZVM_INIT_MODE=sourcing
 ZVM_LINE_INIT_MODE=$ZVM_MODE_INSERT
+# Yank/delete also copy to the system clipboard; OSC 52 works locally, in tmux and over SSH.
+ZVM_SYSTEM_CLIPBOARD_ENABLED=true
+ZVM_CLIPBOARD_USE_OSC52=true
 source "$ZSH_PLUGINS/zsh-vi-mode/zsh-vi-mode.plugin.zsh"
 # zvm's pre-redraw hook returns 1 outside insert mode, which stops
 # add-zle-hook-widget from running later hooks (zsh-syntax-highlighting).
