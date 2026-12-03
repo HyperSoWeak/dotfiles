@@ -21,7 +21,8 @@ export VISUAL=nvim
 
 typeset -U path
 # mise shims: tools installed by mise on machines without pacman.
-path=("$HOME/.local/bin" "$HOME/.local/share/mise/shims" $path)
+# opencode's installer puts its binary in ~/.opencode/bin.
+path=("$HOME/.local/bin" "$HOME/.local/share/mise/shims" "$HOME/.opencode/bin" $path)
 # After path so nvim from mise is found
 export SUDO_EDITOR=$(command -v nvim)
 
