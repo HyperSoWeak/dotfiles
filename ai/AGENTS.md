@@ -58,6 +58,11 @@ Applies to new projects only. In existing repos, follow what's already there.
 - Dev servers / background processes: OK to start for verification; stop them when done
 - If a repeated pattern indicates a stable workflow preference, proactively suggest a prompt update
 
+## Shiori (栞)
+
+- Shiori is Hyper's personal assistant hub, running from `/home/hyper/weak/personal` (T3 Code on garnet). Its instructions are in that repo's `AGENTS.md`.
+- Shiori cannot see other threads' conversations. Cross-thread decisions and repo-level facts must be written to the repo or its `memory/` files to be visible to it.
+
 ## Local
 
 Machine-specific rules live in `~/.config/AGENTS.local.md` (untracked, may not exist). If it exists and its content isn't already in context, read it first: @~/.config/AGENTS.local.md @[AGENTS.local.md](~/.config/AGENTS.local.md)
