@@ -42,15 +42,9 @@ Default to autonomy: keep going until the task is done; stop only when noted bel
 - Add comments only for non-obvious WHY
 - No extra error handling or fallbacks for scenarios that can't happen
 
-## Preferred Tech Stack
+## Deployment
 
-Applies to new projects only. In existing repos, follow what's already there.
-
-- Frontend: React + TypeScript (Vite / Next.js)
-- Backend: Node.js/TypeScript or Python/FastAPI
-- Database: PostgreSQL + Prisma
-- Package manager: pnpm, uv
-- Deployment: Docker on own VPS
+- Default for new projects: Docker on own VPS
 
 ## Miscellaneous
 
