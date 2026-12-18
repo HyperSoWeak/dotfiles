@@ -42,10 +42,6 @@ Default to autonomy: keep going until the task is done; stop only when noted bel
 - Add comments only for non-obvious WHY
 - No extra error handling or fallbacks for scenarios that can't happen
 
-## Deployment
-
-- Default for new projects: Docker on own VPS
-
 ## Miscellaneous
 
 - When asked to "just explain" or "just propose", do not write or edit any files
